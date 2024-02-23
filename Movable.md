@@ -4,4 +4,13 @@ Including:<br>
 `from grid.Movable import Movable`
 
 Usage:<br>
-`setMovableNode(node)` allows either a `NodePath` or a `GameEntity` to be set as an argument. In case of a GameEntity, a valid `node.getNode()` returning `NodePath` should be set. Potentially, any object containing a valid `NodePath` could be handled.
+Create a class that inherits from Movable and specify:
+ - `setMovable(value, speed=0.1)`: accepts / ignores move events
+ - `def stopMoveUp(self)`: triggers when movement up is stopped (eg. an `arrow_up-up` event)
+ - `def stopMoveDown(self)`:
+ - `def stopMoveLeft(self)`:
+ - `def stopMoveRight(self)`:
+ - `def startMoveUp(self)`: triggers when movement up began (eg. an `arrow_up` event)
+ - `def startMoveDown(self)`:
+ - `def startMoveLeft(self)`:
+ - `def startMoveRight(self)`:
